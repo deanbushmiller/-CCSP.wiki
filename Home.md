@@ -1,5 +1,5 @@
 
-## Some reading link for the exam
+## Some reading links
 ### Threat modeling
 * https://threat-modeling.com/
 ### STRIDE
