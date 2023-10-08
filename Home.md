@@ -1,5 +1,5 @@
 
-## Some reading links
+## Threat reading links
 ### Threat modeling
 * https://threat-modeling.com/
 ### STRIDE
@@ -10,5 +10,9 @@
 * https://safecode.org/wp-content/uploads/2017/05/SAFECode_TM_Whitepaper.pdf
 ### PASTA
 * https://versprite.com/blog/what-is-pasta-threat-modeling/
+## You can only read 3
+* https://cloudsecurityalliance.org/artifacts/security-guidance-v4/
+* must create account
+
 
 
