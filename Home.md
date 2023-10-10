@@ -11,8 +11,11 @@
 ### PASTA
 * https://versprite.com/blog/what-is-pasta-threat-modeling/
 ## You can only read 3
+* https://csf.tools/
+* must create CSA account
 * https://cloudsecurityalliance.org/artifacts/security-guidance-v4/
-* must create account
+* https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4/
+
 
 
 
